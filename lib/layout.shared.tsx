@@ -1,5 +1,6 @@
 import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
-import { appName, gitConfig } from './shared';
+import { gitConfig } from './shared';
+import { Wordmark } from '@/components/wordmark';
 
 export function baseOptions(): BaseLayoutProps {
   return {
@@ -12,7 +13,7 @@ export function baseOptions(): BaseLayoutProps {
             alt="Oxiverse logo"
             className="h-8 w-auto rounded-lg"
           />
-          <span className="font-semibold">{appName}</span>
+          <Wordmark className="h-5 w-auto" />
         </span>
       ),
     },

@@ -47,10 +47,7 @@ export default function HomePage() {
       <section className="flex flex-col items-center text-center gap-6 py-24 px-4 max-w-3xl w-full">
         <Wordmark className="h-10 w-auto" />
         <div>
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-            {appName}
-          </h1>
-          <p className="mt-4 text-lg text-fd-muted-foreground">{appDescription}</p>
+          <p className="mt-2 text-lg text-fd-muted-foreground">{appDescription}</p>
         </div>
         <p className="max-w-xl text-sm text-fd-muted-foreground">
           Oxiverse is a 7-year mission to build an open, privacy-first universe of
