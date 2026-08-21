@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "index",
+    "architecture",
+    "api-reference",
+    "getting-started",
+    "development",
+    "testing",
+    "faq",
+    "concepts",
+    "modules",
+    "training",
+    "which-architecture",
+    "benchmarks",
+    "stance-reversal",
+    "capability-meta-identity",
+    "capability-possession-attribute-mining",
+    "capability-object-disambiguated-date-recall",
+    "capability-date-recall-paraphrase",
+    "capability-duration-mining"
+  ]
+}
